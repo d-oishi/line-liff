@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINE Mini App Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <script charset="utf-8" src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>LINE Mini App Demo</h1>
+        <div id="profile" class="hidden">
+            <img id="pictureUrl" src="" alt="Profile Picture">
+            <p id="displayName">Loading...</p>
+            <p id="statusMessage"></p>
+        </div>
+        <div id="error" class="hidden">
+            <p>LIFF Initialization failed.</p>
+            <p id="error-message" style="color: red; word-break: break-all;"></p>
+        </div>
+        <div class="controls">
+            <button id="btn-close">Close App</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
