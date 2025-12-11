@@ -21,6 +21,7 @@ document.addEventListener("DOMContentLoaded", function() {
             document.getElementById('profile').classList.remove('hidden');
             document.getElementById('pictureUrl').src = profile.pictureUrl;
             document.getElementById('displayName').textContent = profile.displayName;
+            document.getElementById('userId').textContent = "UserID: " + profile.userId;
             document.getElementById('statusMessage').textContent = profile.statusMessage;
         }).catch(err => {
             console.error('Failed to get profile', err);
